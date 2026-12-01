@@ -446,7 +446,7 @@ public class FixedSizeValueStringBuilderTests
 
         allocated.ShouldBe(0);
 
-        void Append()
+        static void Append()
         {
             var builder = new FixedSizeValueStringBuilder(stackalloc char[64]);
             builder.Append($"{1,8}{2L,-8}{3.5,6:F1}");
